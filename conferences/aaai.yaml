@@ -139,9 +139,9 @@ aaai2026:
   title: AAAI Conference on Artificial Intelligence
   website: https://aaai.org/conference/aaai/aaai-26/
 aaai2027:
-  acceptanceRate: 17.6
-  acceptanceRateYear: 2026
-  acceptedPapers: 4167
+  acceptanceRate: 13.19
+  acceptanceRateYear: 2027
+  acceptedPapers: 5545
   conferenceEndDate: '2027-02-23'
   conferenceStartDate: '2027-02-16'
   dataSrc: hf-repo
@@ -151,7 +151,7 @@ aaai2027:
   location: "Palais des congr\xE8s de Montr\xE9al, Montr\xE9al, Canada"
   rating: A*
   shortname: AAAI 2027
-  submittedPapers: 23680
+  submittedPapers: 42024
   tags: *id001
   timeline:
   - abstractDeadline: '2026-07-22T11:59:59Z'
@@ -160,9 +160,9 @@ aaai2027:
   title: AAAI Conference on Artificial Intelligence
   website: https://aaai.org/conference/aaai/aaai-27/
 aaai2028:
-  acceptanceRate: 17.6
-  acceptanceRateYear: 2026
-  acceptedPapers: 4167
+  acceptanceRate: 13.19
+  acceptanceRateYear: 2027
+  acceptedPapers: 5545
   conferenceEndDate: '2028-02-21'
   conferenceStartDate: '2028-02-16'
   dataSrc: estimate
@@ -171,7 +171,7 @@ aaai2028:
   isApproximateDeadline: true
   rating: A*
   shortname: AAAI 2028
-  submittedPapers: 23680
+  submittedPapers: 42024
   tags: *id001
   timeline:
   - abstractDeadline: '2027-07-22T11:59:59Z'
