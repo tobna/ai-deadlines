@@ -93,23 +93,23 @@ miccai2026:
     Intervention
   website: https://conferences.miccai.org/2026/
 miccai2027:
-  conferenceEndDate: '2027-10-02'
-  conferenceStartDate: '2027-09-27'
-  dataSrc: estimate
+  conferenceEndDate: '2027-09-30'
+  conferenceStartDate: '2027-09-28'
+  dataSrc: ccf-deadlines
   id: miccai2027
-  isApproximateDeadline: true
+  isApproximateDeadline: false
   rating: A
   shortname: MICCAI 2027
   tags: *id001
   timeline:
-  - abstractDeadline: '2027-02-13T07:59:59Z'
-    deadline: '2027-02-27T07:59:59Z'
-    note: 'From MICCAI 2026: Paper Submission'
-  title: International Conference on Medical Image Computing and Computer-Assisted
+  - abstractDeadline: '2027-02-12T11:59:59Z'
+    deadline: '2027-02-26T11:59:59Z'
+  title: International Conference on Medical Image Computing and Computer Assisted
     Intervention
+  website: https://conferences.miccai.org/2027/en/
 miccai2028:
-  conferenceEndDate: '2028-10-02'
-  conferenceStartDate: '2028-09-27'
+  conferenceEndDate: '2028-10-03'
+  conferenceStartDate: '2028-09-28'
   dataSrc: estimate
   id: miccai2028
   isApproximateDeadline: true
@@ -117,8 +117,7 @@ miccai2028:
   shortname: MICCAI 2028
   tags: *id001
   timeline:
-  - abstractDeadline: '2028-02-13T07:59:59Z'
-    deadline: '2028-02-27T07:59:59Z'
-    note: 'From MICCAI 2026: Paper Submission'
-  title: International Conference on Medical Image Computing and Computer-Assisted
+  - abstractDeadline: '2028-02-12T11:59:59Z'
+    deadline: '2028-02-26T11:59:59Z'
+  title: International Conference on Medical Image Computing and Computer Assisted
     Intervention
