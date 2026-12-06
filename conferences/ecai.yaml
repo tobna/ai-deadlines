@@ -112,7 +112,9 @@ ecai2027:
   submittedPapers: 5233
   tags: *id001
   timeline:
-  - deadline: '2027-04-15T11:59:59Z'
+  - abstractDeadline: '2027-04-27T11:59:59Z'
+    deadline: '2027-05-01T11:59:59Z'
+    note: Main track; phase 1 notification June 11; author response June 26-30.
   title: European Conference on Artificial Intelligence
   website: https://ecai2027.org/
 ecai2028:
@@ -129,5 +131,8 @@ ecai2028:
   submittedPapers: 5233
   tags: *id001
   timeline:
-  - deadline: '2028-04-15T11:59:59Z'
+  - abstractDeadline: '2028-04-27T11:59:59Z'
+    deadline: '2028-05-01T11:59:59Z'
+    note: 'From ECAI 2027: Main track; phase 1 notification June 11; author response
+      June 26-30.'
   title: European Conference on Artificial Intelligence
