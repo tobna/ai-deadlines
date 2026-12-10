@@ -90,7 +90,7 @@ ijcb2027:
   shortname: IJCB 2027
   tags: *id001
   timeline:
-  - deadline: '2027-04-11T11:59:59Z'
+  - deadline: '2027-04-10T11:59:59Z'
   title: International Joint Conference on Biometrics
   website: https://ijcb2027.ieee-biometrics.org/
 ijcb2028:
@@ -103,5 +103,5 @@ ijcb2028:
   shortname: IJCB 2028
   tags: *id001
   timeline:
-  - deadline: '2028-04-11T11:59:59Z'
+  - deadline: '2028-04-10T11:59:59Z'
   title: International Joint Conference on Biometrics
