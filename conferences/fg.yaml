@@ -86,6 +86,7 @@ fg2027:
   dataSrc: ccf-deadlines
   id: fg2027
   isApproximateDeadline: false
+  location: Marrakech, Morocco
   rating: B
   shortname: FG 2027
   tags: *id001

@@ -92,6 +92,7 @@ icann2027:
   dataSrc: ccf-deadlines
   id: icann2027
   isApproximateDeadline: false
+  location: "Link\xF6ping, Sweden"
   rating: C
   shortname: ICANN 2027
   tags: *id001

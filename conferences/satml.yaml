@@ -56,6 +56,7 @@ satml2027:
   dataSrc: ccf-deadlines
   id: satml2027
   isApproximateDeadline: false
+  location: Reykjavik, Iceland
   shortname: SATML 2027
   tags: *id001
   timeline:

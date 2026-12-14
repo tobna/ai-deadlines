@@ -98,6 +98,7 @@ miccai2027:
   dataSrc: ccf-deadlines
   id: miccai2027
   isApproximateDeadline: false
+  location: Auckland, New Zealand
   rating: A
   shortname: MICCAI 2027
   tags: *id001
