@@ -87,23 +87,21 @@ icann2026:
   title: 35th International Conference on Artificial Neural Networks
   website: https://e-nns.org/icann2026/
 icann2027:
-  conferenceEndDate: '2027-09-19'
-  conferenceStartDate: '2027-09-14'
-  dataSrc: estimate
+  conferenceEndDate: '2027-08-27'
+  conferenceStartDate: '2027-08-24'
+  dataSrc: ccf-deadlines
   id: icann2027
-  isApproximateDeadline: true
+  isApproximateDeadline: false
   rating: C
   shortname: ICANN 2027
   tags: *id001
   timeline:
-  - deadline: '2027-03-31T11:59:59Z'
-    note: 'From ICANN 2026: Extended Paper Submission Deadline'
-  - deadline: '2027-06-07T11:59:59Z'
-    note: 'From ICANN 2026: Workshop Paper Submission Deadline'
-  title: 35th International Conference on Artificial Neural Networks
+  - deadline: '2027-03-17T11:59:59Z'
+  title: International Conference on Artificial Neural Networks
+  website: https://e-nns.org/icann2027/
 icann2028:
-  conferenceEndDate: '2028-09-19'
-  conferenceStartDate: '2028-09-14'
+  conferenceEndDate: '2028-08-29'
+  conferenceStartDate: '2028-08-24'
   dataSrc: estimate
   id: icann2028
   isApproximateDeadline: true
@@ -111,8 +109,5 @@ icann2028:
   shortname: ICANN 2028
   tags: *id001
   timeline:
-  - deadline: '2028-03-31T11:59:59Z'
-    note: 'From ICANN 2026: Extended Paper Submission Deadline'
-  - deadline: '2028-06-07T11:59:59Z'
-    note: 'From ICANN 2026: Workshop Paper Submission Deadline'
-  title: 35th International Conference on Artificial Neural Networks
+  - deadline: '2028-03-17T11:59:59Z'
+  title: International Conference on Artificial Neural Networks
