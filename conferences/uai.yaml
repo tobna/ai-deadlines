@@ -106,6 +106,9 @@ uai2026:
   title: Conference on Uncertainty in Artificial Intelligence
   website: https://www.auai.org/uai2026/
 uai2027:
+  acceptanceRate: 30.54
+  acceptanceRateYear: 2026
+  acceptedPapers: 332
   conferenceEndDate: '2027-08-19'
   conferenceStartDate: '2027-08-17'
   dataSrc: ccf-deadlines
@@ -113,12 +116,16 @@ uai2027:
   isApproximateDeadline: false
   rating: A
   shortname: UAI 2027
+  submittedPapers: 1087
   tags: *id001
   timeline:
   - deadline: '2027-02-27T11:59:59Z'
   title: Conference on Uncertainty in Artificial Intelligence
   website: https://www.auai.org/uai2027/
 uai2028:
+  acceptanceRate: 30.54
+  acceptanceRateYear: 2026
+  acceptedPapers: 332
   conferenceEndDate: '2028-08-22'
   conferenceStartDate: '2028-08-17'
   dataSrc: estimate
@@ -126,6 +133,7 @@ uai2028:
   isApproximateDeadline: true
   rating: A
   shortname: UAI 2028
+  submittedPapers: 1087
   tags: *id001
   timeline:
   - deadline: '2028-02-27T11:59:59Z'
