@@ -125,9 +125,9 @@ iclr2026:
   title: The Fourteenth International Conference on Learning Representations
   website: https://iclr.cc/Conferences/2026
 iclr2027:
-  acceptanceRate: 28.18
-  acceptanceRateYear: 2026
-  acceptedPapers: 5339
+  acceptanceRate: 25.43
+  acceptanceRateYear: 2027
+  acceptedPapers: 10876
   conferenceEndDate: '2027-04-30'
   conferenceStartDate: '2027-04-26'
   dataSrc: hf-repo
@@ -137,7 +137,7 @@ iclr2027:
   location: Moscone Center, San Francisco, CA
   rating: A*
   shortname: ICLR 2027
-  submittedPapers: 18949
+  submittedPapers: 42762
   tags: *id001
   timeline:
   - abstractDeadline: '2026-09-19T11:59:59Z'
@@ -146,9 +146,9 @@ iclr2027:
   title: The Fifteenth International Conference on Learning Representations
   website: https://iclr.cc/Conferences/2027
 iclr2028:
-  acceptanceRate: 28.18
-  acceptanceRateYear: 2026
-  acceptedPapers: 5339
+  acceptanceRate: 25.43
+  acceptanceRateYear: 2027
+  acceptedPapers: 10876
   conferenceEndDate: '2028-05-01'
   conferenceStartDate: '2028-04-26'
   dataSrc: estimate
@@ -157,7 +157,7 @@ iclr2028:
   isApproximateDeadline: true
   rating: A*
   shortname: ICLR 2028
-  submittedPapers: 18949
+  submittedPapers: 42762
   tags: *id001
   timeline:
   - abstractDeadline: '2027-09-19T11:59:59Z'
