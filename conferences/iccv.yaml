@@ -59,6 +59,9 @@ iccv2025:
   title: International Conference on Computer Vision
   website: https://iccv.thecvf.com/Conferences/2025/
 iccv2027:
+  acceptanceRate: 24.01
+  acceptanceRateYear: 2025
+  acceptedPapers: 2698
   conferenceEndDate: '2027-10-07'
   conferenceStartDate: '2027-10-05'
   dataSrc: off-website
@@ -67,6 +70,7 @@ iccv2027:
   isApproximateDeadline: false
   rating: A*
   shortname: ICCV 2027
+  submittedPapers: 11239
   tags: *id001
   timeline:
   - deadline: '2027-03-12T11:59:59Z'
