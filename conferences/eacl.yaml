@@ -64,9 +64,9 @@ eacl2024:
     Linguistics
   website: https://2024.eacl.org/
 eacl2026:
-  acceptanceRate: 20.29
-  acceptanceRateYear: 2024
-  acceptedPapers: 226
+  acceptanceRate: 32.6
+  acceptanceRateYear: 2026
+  acceptedPapers: 445
   conferenceEndDate: '2026-03-27'
   conferenceStartDate: '2026-03-25'
   dataSrc: ccf-deadlines
@@ -75,7 +75,7 @@ eacl2026:
   isApproximateDeadline: false
   rating: A
   shortname: EACL 2026
-  submittedPapers: 1114
+  submittedPapers: 1365
   tags: *id001
   timeline:
   - deadline: '2025-10-07T11:59:59Z'
@@ -86,9 +86,9 @@ eacl2026:
     Linguistics
   website: https://2026.eacl.org/
 eacl2027:
-  acceptanceRate: 20.29
-  acceptanceRateYear: 2024
-  acceptedPapers: 226
+  acceptanceRate: 32.6
+  acceptanceRateYear: 2026
+  acceptedPapers: 445
   conferenceEndDate: '2027-03-12'
   conferenceStartDate: '2027-03-10'
   dataSrc: ccf-deadlines
@@ -98,7 +98,7 @@ eacl2027:
   location: Athens, Greece
   rating: A
   shortname: EACL 2027
-  submittedPapers: 1114
+  submittedPapers: 1365
   tags: *id001
   timeline:
   - deadline: '2026-08-04T11:59:59Z'
