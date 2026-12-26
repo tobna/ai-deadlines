@@ -129,6 +129,9 @@ emnlp2026:
   title: The annual Conference on Empirical Methods in Natural Language Processing
   website: https://2026.emnlp.org/
 emnlp2027:
+  acceptanceRate: 15.32
+  acceptanceRateYear: 2026
+  acceptedPapers: 2705
   conferenceEndDate: '2027-11-07'
   conferenceStartDate: '2027-11-02'
   dataSrc: ccf-deadlines
@@ -137,6 +140,7 @@ emnlp2027:
   isApproximateDeadline: false
   rating: A*
   shortname: EMNLP 2027
+  submittedPapers: 17661
   tags: *id001
   timeline:
   - deadline: '2027-04-06T11:59:59Z'
@@ -144,6 +148,9 @@ emnlp2027:
   title: The annual Conference on Empirical Methods in Natural Language Processing
   website: https://2027.emnlp.org/
 emnlp2028:
+  acceptanceRate: 15.32
+  acceptanceRateYear: 2026
+  acceptedPapers: 2705
   conferenceEndDate: '2028-11-07'
   conferenceStartDate: '2028-11-02'
   dataSrc: estimate
@@ -152,6 +159,7 @@ emnlp2028:
   isApproximateDeadline: true
   rating: A*
   shortname: EMNLP 2028
+  submittedPapers: 17661
   tags: *id001
   timeline:
   - deadline: '2028-04-06T11:59:59Z'
