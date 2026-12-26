@@ -113,7 +113,7 @@ conll2027:
   timeline:
   - deadline: '2027-03-19T11:59:59Z'
   title: Conference on Computational Natural Language Learning
-  website: https://conll.org/
+  website: https://www.conll.org/2027
 conll2028:
   conferenceEndDate: '2028-08-23'
   conferenceStartDate: '2028-08-18'
