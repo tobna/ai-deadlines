@@ -38,9 +38,9 @@ aistats2022:
   title: International Conference on Artificial Intelligence and Statistics
   website: https://aistats.org/aistats2022/
 aistats2023:
-  acceptanceRate: 29.26
-  acceptanceRateYear: 2022
-  acceptedPapers: 493
+  acceptanceRate: 29.37
+  acceptanceRateYear: 2023
+  acceptedPapers: 496
   conferenceEndDate: '2023-04-27'
   conferenceStartDate: '2023-04-25'
   dataSrc: ccf-deadlines
@@ -49,7 +49,7 @@ aistats2023:
   isApproximateDeadline: false
   rating: A
   shortname: AISTATS 2023
-  submittedPapers: 1685
+  submittedPapers: 1689
   tags: *id001
   timeline:
   - abstractDeadline: '2022-10-07T11:59:59Z'
@@ -99,9 +99,9 @@ aistats2025:
   title: International Conference on Artificial Intelligence and Statistics
   website: https://aistats.org/aistats2025
 aistats2026:
-  acceptanceRate: 31.33
-  acceptanceRateYear: 2025
-  acceptedPapers: 583
+  acceptanceRate: 28.07
+  acceptanceRateYear: 2026
+  acceptedPapers: 590
   conferenceEndDate: '2026-05-05'
   conferenceStartDate: '2026-05-02'
   dataSrc: hf-repo
@@ -111,7 +111,7 @@ aistats2026:
   location: Hilton Tangier Al Houara Resort & Spa
   rating: A
   shortname: AISTATS 2026
-  submittedPapers: 1861
+  submittedPapers: 2102
   tags: *id001
   timeline:
   - abstractDeadline: '2025-09-26T11:59:59Z'
@@ -121,9 +121,9 @@ aistats2026:
   title: International Conference on Artificial Intelligence and Statistics
   website: https://virtual.aistats.org/Conferences/2026
 aistats2027:
-  acceptanceRate: 31.33
-  acceptanceRateYear: 2025
-  acceptedPapers: 583
+  acceptanceRate: 28.07
+  acceptanceRateYear: 2026
+  acceptedPapers: 590
   conferenceEndDate: '2027-05-06'
   conferenceStartDate: '2027-05-03'
   dataSrc: ccf-deadlines
@@ -133,7 +133,7 @@ aistats2027:
   location: Montreal, Canada
   rating: A
   shortname: AISTATS 2027
-  submittedPapers: 1861
+  submittedPapers: 2102
   tags: *id001
   timeline:
   - abstractDeadline: '2026-09-30T11:59:59Z'
@@ -141,9 +141,9 @@ aistats2027:
   title: International Conference on Artificial Intelligence and Statistics
   website: https://virtual.aistats.org/Conferences/2027
 aistats2028:
-  acceptanceRate: 31.33
-  acceptanceRateYear: 2025
-  acceptedPapers: 583
+  acceptanceRate: 28.07
+  acceptanceRateYear: 2026
+  acceptedPapers: 590
   conferenceEndDate: '2028-05-08'
   conferenceStartDate: '2028-05-03'
   dataSrc: estimate
@@ -152,7 +152,7 @@ aistats2028:
   isApproximateDeadline: true
   rating: A
   shortname: AISTATS 2028
-  submittedPapers: 1861
+  submittedPapers: 2102
   tags: *id001
   timeline:
   - abstractDeadline: '2027-09-30T11:59:59Z'
