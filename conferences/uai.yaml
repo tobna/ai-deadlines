@@ -138,3 +138,19 @@ uai2028:
   timeline:
   - deadline: '2028-02-27T11:59:59Z'
   title: Conference on Uncertainty in Artificial Intelligence
+uai2029:
+  acceptanceRate: 30.54
+  acceptanceRateYear: 2026
+  acceptedPapers: 332
+  conferenceEndDate: '2029-08-22'
+  conferenceStartDate: '2029-08-17'
+  dataSrc: estimate
+  id: uai2029
+  isApproximateDeadline: true
+  rating: A
+  shortname: UAI 2029
+  submittedPapers: 1087
+  tags: *id001
+  timeline:
+  - deadline: '2029-02-27T11:59:59Z'
+  title: Conference on Uncertainty in Artificial Intelligence

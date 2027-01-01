@@ -136,3 +136,22 @@ ecai2028:
     note: 'From ECAI 2027: Main track; phase 1 notification June 11; author response
       June 26-30.'
   title: European Conference on Artificial Intelligence
+ecai2029:
+  acceptanceRate: 13.63
+  acceptanceRateYear: 2026
+  acceptedPapers: 713
+  conferenceEndDate: '2029-10-09'
+  conferenceStartDate: '2029-10-04'
+  dataSrc: estimate
+  id: ecai2029
+  isApproximateDeadline: true
+  rating: A
+  shortname: ECAI 2029
+  submittedPapers: 5233
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2029-04-27T11:59:59Z'
+    deadline: '2029-05-01T11:59:59Z'
+    note: 'From ECAI 2027: Main track; phase 1 notification June 11; author response
+      June 26-30.'
+  title: European Conference on Artificial Intelligence

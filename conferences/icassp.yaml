@@ -141,3 +141,19 @@ icassp2028:
   timeline:
   - deadline: '2027-09-24T11:59:59Z'
   title: IEEE International Conference on Acoustics, Speech, and Signal Processing
+icassp2029:
+  acceptanceRate: 45.27
+  acceptanceRateYear: 2025
+  acceptedPapers: 3145
+  conferenceEndDate: '2029-05-21'
+  conferenceStartDate: '2029-05-16'
+  dataSrc: estimate
+  id: icassp2029
+  isApproximateDeadline: true
+  rating: B
+  shortname: ICASSP 2029
+  submittedPapers: 6947
+  tags: *id001
+  timeline:
+  - deadline: '2028-09-24T11:59:59Z'
+  title: IEEE International Conference on Acoustics, Speech, and Signal Processing

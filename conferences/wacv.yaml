@@ -171,3 +171,25 @@ wacv2028:
     deadline: '2027-08-29T11:59:59Z'
     note: 'From WACV 2027: Round 2'
   title: Winter Conference on Applications of Computer Vision
+wacv2029:
+  acceptanceRate: 41.41
+  acceptanceRateYear: 2024
+  acceptedPapers: 846
+  conferenceEndDate: '2029-01-11'
+  conferenceStartDate: '2029-01-06'
+  dataSrc: estimate
+  h5Index: 131
+  id: wacv2029
+  isApproximateDeadline: true
+  rating: A
+  shortname: WACV 2029
+  submittedPapers: 2043
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2028-06-20T11:59:59Z'
+    deadline: '2028-06-27T11:59:59Z'
+    note: 'From WACV 2027: Round 1'
+  - abstractDeadline: '2028-08-22T11:59:59Z'
+    deadline: '2028-08-29T11:59:59Z'
+    note: 'From WACV 2027: Round 2'
+  title: Winter Conference on Applications of Computer Vision

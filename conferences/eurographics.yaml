@@ -72,3 +72,20 @@ eurographics2028:
     deadline: '2027-10-01T23:59:59Z'
     note: 'From Eurographics 2027: Full paper submission deadline'
   title: The 48th Annual Conference of the European Association for Computer Graphics
+eurographics2029:
+  acceptanceRate: 37.94
+  acceptanceRateYear: 2026
+  acceptedPapers: 96
+  conferenceEndDate: '2029-05-15'
+  conferenceStartDate: '2029-05-10'
+  dataSrc: estimate
+  id: eurographics2029
+  isApproximateDeadline: true
+  shortname: Eurographics 2029
+  submittedPapers: 253
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2028-09-25T23:59:59Z'
+    deadline: '2028-10-01T23:59:59Z'
+    note: 'From Eurographics 2027: Full paper submission deadline'
+  title: The 48th Annual Conference of the European Association for Computer Graphics

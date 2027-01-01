@@ -113,3 +113,16 @@ icip2028:
   timeline:
   - deadline: '2028-04-01T11:59:59Z'
   title: The IEEE International Conference on Image Processing
+icip2029:
+  conferenceEndDate: '2029-12-04'
+  conferenceStartDate: '2029-11-29'
+  dataSrc: estimate
+  h5Index: 55
+  id: icip2029
+  isApproximateDeadline: true
+  rating: B
+  shortname: ICIP 2029
+  tags: *id001
+  timeline:
+  - deadline: '2029-04-01T11:59:59Z'
+  title: The IEEE International Conference on Image Processing

@@ -35,3 +35,13 @@ robosoft2028:
   tags: *id001
   timeline:
   - deadline: '2027-10-30T23:59:59Z'
+robosoft2029:
+  conferenceEndDate: '2029-04-10'
+  conferenceStartDate: '2029-04-05'
+  dataSrc: estimate
+  id: robosoft2029
+  isApproximateDeadline: true
+  shortname: RoboSoft 2029
+  tags: *id001
+  timeline:
+  - deadline: '2028-10-30T23:59:59Z'

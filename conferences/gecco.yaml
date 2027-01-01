@@ -110,3 +110,16 @@ gecco2028:
   - abstractDeadline: '2028-01-19T11:59:59Z'
     deadline: '2028-01-26T11:59:59Z'
   title: Genetic and Evolutionary Computation Conference
+gecco2029:
+  conferenceEndDate: '2029-07-17'
+  conferenceStartDate: '2029-07-12'
+  dataSrc: estimate
+  id: gecco2029
+  isApproximateDeadline: true
+  rating: A
+  shortname: GECCO 2029
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2029-01-19T11:59:59Z'
+    deadline: '2029-01-26T11:59:59Z'
+  title: Genetic and Evolutionary Computation Conference

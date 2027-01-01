@@ -148,3 +148,20 @@ sigir2028:
   - abstractDeadline: '2028-01-15T11:59:59Z'
     deadline: '2028-01-22T11:59:59Z'
   title: International Conference on Research on Development in Information Retrieval
+sigir2029:
+  acceptanceRate: 18.41
+  acceptanceRateYear: 2026
+  acceptedPapers: 234
+  conferenceEndDate: '2029-07-25'
+  conferenceStartDate: '2029-07-20'
+  dataSrc: estimate
+  id: sigir2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: SIGIR 2029
+  submittedPapers: 1271
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2029-01-15T11:59:59Z'
+    deadline: '2029-01-22T11:59:59Z'
+  title: International Conference on Research on Development in Information Retrieval

@@ -117,3 +117,19 @@ ijcnn2028:
   timeline:
   - deadline: '2028-02-01T11:59:59Z'
   title: International Joint Conference on Neural Networks
+ijcnn2029:
+  acceptanceRate: 40.0
+  acceptanceRateYear: 2025
+  acceptedPapers: 2320
+  conferenceEndDate: '2029-06-19'
+  conferenceStartDate: '2029-06-14'
+  dataSrc: estimate
+  id: ijcnn2029
+  isApproximateDeadline: true
+  rating: B
+  shortname: IJCNN 2029
+  submittedPapers: 5800
+  tags: *id001
+  timeline:
+  - deadline: '2029-02-01T11:59:59Z'
+  title: International Joint Conference on Neural Networks

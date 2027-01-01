@@ -112,3 +112,15 @@ icann2028:
   timeline:
   - deadline: '2028-03-17T11:59:59Z'
   title: International Conference on Artificial Neural Networks
+icann2029:
+  conferenceEndDate: '2029-08-29'
+  conferenceStartDate: '2029-08-24'
+  dataSrc: estimate
+  id: icann2029
+  isApproximateDeadline: true
+  rating: C
+  shortname: ICANN 2029
+  tags: *id001
+  timeline:
+  - deadline: '2029-03-17T11:59:59Z'
+  title: International Conference on Artificial Neural Networks

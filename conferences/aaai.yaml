@@ -178,3 +178,22 @@ aaai2028:
     deadline: '2027-07-29T11:59:59Z'
     note: 'From AAAI 2027: Paper submission deadline'
   title: AAAI Conference on Artificial Intelligence
+aaai2029:
+  acceptanceRate: 13.19
+  acceptanceRateYear: 2027
+  acceptedPapers: 5545
+  conferenceEndDate: '2029-02-21'
+  conferenceStartDate: '2029-02-16'
+  dataSrc: estimate
+  h5Index: 232
+  id: aaai2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: AAAI 2029
+  submittedPapers: 42024
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2028-07-22T11:59:59Z'
+    deadline: '2028-07-29T11:59:59Z'
+    note: 'From AAAI 2027: Paper submission deadline'
+  title: AAAI Conference on Artificial Intelligence

@@ -76,3 +76,20 @@ iccv2027:
   - deadline: '2027-03-12T11:59:59Z'
   title: International Conference on Computer Vision
   website: https://iccv.thecvf.com/Conferences/2027/
+iccv2029:
+  acceptanceRate: 24.01
+  acceptanceRateYear: 2025
+  acceptedPapers: 2698
+  conferenceEndDate: '2029-10-10'
+  conferenceStartDate: '2029-10-05'
+  dataSrc: estimate
+  h5Index: 256
+  id: iccv2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: ICCV 2029
+  submittedPapers: 11239
+  tags: *id001
+  timeline:
+  - deadline: '2029-03-12T11:59:59Z'
+  title: International Conference on Computer Vision

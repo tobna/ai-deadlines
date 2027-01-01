@@ -108,3 +108,25 @@ eacl2027:
   title: The Annual Conference of the European Chapter of the Association for Computational
     Linguistics
   website: https://2027.eacl.org/
+eacl2029:
+  acceptanceRate: 32.6
+  acceptanceRateYear: 2026
+  acceptedPapers: 445
+  conferenceEndDate: '2029-03-15'
+  conferenceStartDate: '2029-03-10'
+  dataSrc: estimate
+  h5Index: 77
+  id: eacl2029
+  isApproximateDeadline: true
+  rating: A
+  shortname: EACL 2029
+  submittedPapers: 1365
+  tags: *id001
+  timeline:
+  - deadline: '2028-08-04T11:59:59Z'
+    note: 'From EACL 2027: ARR Submission'
+  - deadline: '2028-10-12T11:59:59Z'
+    note: 'From EACL 2027: EACL commitment after ARR meta-reviews; reviewed papers
+      only'
+  title: The Annual Conference of the European Chapter of the Association for Computational
+    Linguistics

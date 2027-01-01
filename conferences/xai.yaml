@@ -55,3 +55,15 @@ xai2028:
   timeline:
   - deadline: '2028-02-02T11:59:59Z'
   title: World Conference on Explainable Artificial Intelligence
+xai2029:
+  conferenceEndDate: '2029-07-12'
+  conferenceStartDate: '2029-07-07'
+  dataSrc: estimate
+  h5Index: 14
+  id: xai2029
+  isApproximateDeadline: true
+  shortname: xAI 2029
+  tags: *id001
+  timeline:
+  - deadline: '2029-02-02T11:59:59Z'
+  title: World Conference on Explainable Artificial Intelligence

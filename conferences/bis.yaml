@@ -54,3 +54,14 @@ bis2027:
   - deadline: '2027-01-11T11:59:59Z'
   title: International Conference on Business Information Systems
   website: https://bisconf.org/2027/
+bis2029:
+  conferenceEndDate: '2029-06-28'
+  conferenceStartDate: '2029-06-23'
+  dataSrc: estimate
+  id: bis2029
+  isApproximateDeadline: true
+  shortname: BIS 2029
+  tags: *id001
+  timeline:
+  - deadline: '2029-01-11T11:59:59Z'
+  title: International Conference on Business Information Systems

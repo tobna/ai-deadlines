@@ -104,3 +104,21 @@ naacl2027:
   title: The Annual Conference of the Nations of the Americas Chapter of the Association
     for Computational Linguistics
   website: https://2027.naacl.org/
+naacl2029:
+  acceptanceRate: 22.57
+  acceptanceRateYear: 2025
+  acceptedPapers: 719
+  conferenceEndDate: '2029-06-06'
+  conferenceStartDate: '2029-06-01'
+  dataSrc: estimate
+  h5Index: 126
+  id: naacl2029
+  isApproximateDeadline: true
+  rating: A
+  shortname: NAACL 2029
+  submittedPapers: 3185
+  tags: *id001
+  timeline:
+  - deadline: '2028-10-13T11:59:59Z'
+  title: The Annual Conference of the Nations of the Americas Chapter of the Association
+    for Computational Linguistics

@@ -104,3 +104,16 @@ evocop2028:
   - deadline: '2027-11-17T11:59:59Z'
     note: 'From EvoCOP 2027: Full papers'
   title: European Conference on Evolutionary Computation in Combinatorial Optimisation
+evocop2029:
+  conferenceEndDate: '2029-04-05'
+  conferenceStartDate: '2029-03-31'
+  dataSrc: estimate
+  id: evocop2029
+  isApproximateDeadline: true
+  rating: B
+  shortname: EvoCOP 2029
+  tags: *id001
+  timeline:
+  - deadline: '2028-11-17T11:59:59Z'
+    note: 'From EvoCOP 2027: Full papers'
+  title: European Conference on Evolutionary Computation in Combinatorial Optimisation

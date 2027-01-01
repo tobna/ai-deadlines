@@ -76,3 +76,15 @@ satml2028:
   - abstractDeadline: '2027-09-23T11:59:59Z'
     deadline: '2027-09-30T11:59:59Z'
   title: IEEE Conference on Secure and Trustworthy Machine Learning
+satml2029:
+  conferenceEndDate: '2029-05-09'
+  conferenceStartDate: '2029-05-04'
+  dataSrc: estimate
+  id: satml2029
+  isApproximateDeadline: true
+  shortname: SATML 2029
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2028-09-23T11:59:59Z'
+    deadline: '2028-09-30T11:59:59Z'
+  title: IEEE Conference on Secure and Trustworthy Machine Learning

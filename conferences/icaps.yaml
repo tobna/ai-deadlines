@@ -111,3 +111,16 @@ icaps2028:
   - abstractDeadline: '2027-12-08T11:59:59Z'
     deadline: '2027-12-15T11:59:59Z'
   title: International Conference on Automated Planning and Scheduling
+icaps2029:
+  conferenceEndDate: '2029-07-05'
+  conferenceStartDate: '2029-06-30'
+  dataSrc: estimate
+  id: icaps2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: ICAPS 2029
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2028-12-08T11:59:59Z'
+    deadline: '2028-12-15T11:59:59Z'
+  title: International Conference on Automated Planning and Scheduling

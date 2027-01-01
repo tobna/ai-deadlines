@@ -148,3 +148,21 @@ www2028:
     deadline: '2027-10-26T11:59:59Z'
     note: 'From WWW 2027: Paper Submission'
   title: The Web Conference
+www2029:
+  acceptanceRate: 20.06
+  acceptanceRateYear: 2026
+  acceptedPapers: 676
+  conferenceEndDate: '2029-05-15'
+  conferenceStartDate: '2029-05-10'
+  dataSrc: estimate
+  id: www2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: WWW 2029
+  submittedPapers: 3370
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2028-10-19T11:59:59Z'
+    deadline: '2028-10-26T11:59:59Z'
+    note: 'From WWW 2027: Paper Submission'
+  title: The Web Conference

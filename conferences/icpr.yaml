@@ -66,3 +66,19 @@ icpr2027:
       17 (provisional, cutoff unspecified)
   title: International Conference on Pattern Recognition
   website: https://www.icpr2027.com/
+icpr2029:
+  conferenceEndDate: '2029-10-09'
+  conferenceStartDate: '2029-10-04'
+  dataSrc: estimate
+  h5Index: 68
+  id: icpr2029
+  isApproximateDeadline: true
+  rating: B
+  shortname: ICPR 2029
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2029-03-02T11:59:59Z'
+    deadline: '2029-03-09T11:59:59Z'
+    note: 'From ICPR 2027: All dates tentative; March 1 is paper registration; author
+      rebuttal May 17 (provisional, cutoff unspecified)'
+  title: International Conference on Pattern Recognition

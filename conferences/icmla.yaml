@@ -95,3 +95,16 @@ icmla2028:
   - deadline: '2028-05-16T11:59:59Z'
     note: 'From ICMLA 2027: Main Conference Papers DDL.'
   title: International Conference on Machine Learning and Applications
+icmla2029:
+  conferenceEndDate: '2029-12-19'
+  conferenceStartDate: '2029-12-14'
+  dataSrc: estimate
+  id: icmla2029
+  isApproximateDeadline: true
+  rating: C
+  shortname: ICMLA 2029
+  tags: *id001
+  timeline:
+  - deadline: '2029-05-16T11:59:59Z'
+    note: 'From ICMLA 2027: Main Conference Papers DDL.'
+  title: International Conference on Machine Learning and Applications

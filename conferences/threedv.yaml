@@ -99,3 +99,16 @@ threedv2028:
   - deadline: '2027-08-28T18:00:00Z'
     note: 'From 3DV 2027: Paper Submission Deadline'
   title: International Conference on 3D Vision
+threedv2029:
+  conferenceEndDate: '2029-04-11'
+  conferenceStartDate: '2029-04-06'
+  dataSrc: estimate
+  h5Index: 56
+  id: threedv2029
+  isApproximateDeadline: true
+  shortname: 3DV 2029
+  tags: *id001
+  timeline:
+  - deadline: '2028-08-28T18:00:00Z'
+    note: 'From 3DV 2027: Paper Submission Deadline'
+  title: International Conference on 3D Vision

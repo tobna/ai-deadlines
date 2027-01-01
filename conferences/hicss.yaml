@@ -72,3 +72,15 @@ hicss2028:
   - deadline: '2027-06-16T09:59:59Z'
     note: 'From HICSS 2027: Paper Submission'
   title: Hawaii International Conference on System Sciences
+hicss2029:
+  conferenceEndDate: '2029-01-10'
+  conferenceStartDate: '2029-01-05'
+  dataSrc: estimate
+  id: hicss2029
+  isApproximateDeadline: true
+  shortname: HICSS 2029
+  tags: *id001
+  timeline:
+  - deadline: '2028-06-16T09:59:59Z'
+    note: 'From HICSS 2027: Paper Submission'
+  title: Hawaii International Conference on System Sciences

@@ -112,3 +112,17 @@ evomusart2028:
     note: 'From EvoMUSART 2027: Full papers'
   title: International Conference on Artificial Intelligence in Music, Sound, Art
     and Design
+evomusart2029:
+  conferenceEndDate: '2029-04-05'
+  conferenceStartDate: '2029-03-31'
+  dataSrc: estimate
+  id: evomusart2029
+  isApproximateDeadline: true
+  rating: C
+  shortname: EvoMUSART 2029
+  tags: *id001
+  timeline:
+  - deadline: '2028-11-17T11:59:59Z'
+    note: 'From EvoMUSART 2027: Full papers'
+  title: International Conference on Artificial Intelligence in Music, Sound, Art
+    and Design

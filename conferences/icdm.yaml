@@ -151,3 +151,21 @@ icdm2028:
   - deadline: '2028-06-07T11:59:59Z'
     note: 'From ICDM 2027: Full papers; dates are tentative and subject to change'
   title: IEEE International Conference on Data Mining
+icdm2029:
+  acceptanceRate: 13.5
+  acceptanceRateYear: 2025
+  acceptedPapers: 106
+  conferenceEndDate: '2029-11-20'
+  conferenceStartDate: '2029-11-15'
+  dataSrc: estimate
+  h5Index: 50
+  id: icdm2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: ICDM 2029
+  submittedPapers: 785
+  tags: *id001
+  timeline:
+  - deadline: '2029-06-07T11:59:59Z'
+    note: 'From ICDM 2027: Full papers; dates are tentative and subject to change'
+  title: IEEE International Conference on Data Mining

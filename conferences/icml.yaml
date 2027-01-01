@@ -227,3 +227,21 @@ icml2028:
   - abstractDeadline: '2028-01-15T11:59:59Z'
     deadline: '2028-01-23T11:59:59Z'
   title: International Conference on Machine Learning
+icml2029:
+  acceptanceRate: 26.56
+  acceptanceRateYear: 2026
+  acceptedPapers: 6352
+  conferenceEndDate: '2029-08-07'
+  conferenceStartDate: '2029-08-02'
+  dataSrc: estimate
+  h5Index: 272
+  id: icml2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: ICML 2029
+  submittedPapers: 23918
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2029-01-15T11:59:59Z'
+    deadline: '2029-01-23T11:59:59Z'
+  title: International Conference on Machine Learning

@@ -130,3 +130,17 @@ interspeech2028:
     note: 'From InterSpeech 2027: Regular papers; rebuttal April 13-20. Date-only
       milestones use AoE end-of-day convention, converted to UTC.'
   title: Conference of the International Speech Communication Association
+interspeech2029:
+  conferenceEndDate: '2029-09-03'
+  conferenceStartDate: '2029-08-29'
+  dataSrc: estimate
+  id: interspeech2029
+  isApproximateDeadline: true
+  rating: A
+  shortname: InterSpeech 2029
+  tags: *id001
+  timeline:
+  - deadline: '2029-02-10T23:59:59Z'
+    note: 'From InterSpeech 2027: Regular papers; rebuttal April 13-20. Date-only
+      milestones use AoE end-of-day convention, converted to UTC.'
+  title: Conference of the International Speech Communication Association

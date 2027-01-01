@@ -67,3 +67,14 @@ cpal2028:
   timeline:
   - deadline: '2027-12-13T11:59:59Z'
   title: The Conference on Parsimony and Learning
+cpal2029:
+  conferenceEndDate: '2029-03-28'
+  conferenceStartDate: '2029-03-23'
+  dataSrc: estimate
+  id: cpal2029
+  isApproximateDeadline: true
+  shortname: CPAL 2029
+  tags: *id001
+  timeline:
+  - deadline: '2028-12-13T11:59:59Z'
+  title: The Conference on Parsimony and Learning

@@ -174,3 +174,21 @@ acl2028:
   - deadline: '2028-01-05T11:59:59Z'
     note: 'From ACL 2027: ARR Submission'
   title: Annual Meeting of the Association for Computational Linguistics
+acl2029:
+  acceptanceRate: 18.91
+  acceptanceRateYear: 2026
+  acceptedPapers: 2297
+  conferenceEndDate: '2029-08-25'
+  conferenceStartDate: '2029-08-20'
+  dataSrc: estimate
+  h5Index: 236
+  id: acl2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: ACL 2029
+  submittedPapers: 12148
+  tags: *id001
+  timeline:
+  - deadline: '2029-01-05T11:59:59Z'
+    note: 'From ACL 2027: ARR Submission'
+  title: Annual Meeting of the Association for Computational Linguistics

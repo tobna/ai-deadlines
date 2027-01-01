@@ -149,3 +149,20 @@ chi2028:
   - deadline: '2027-09-11T11:59:59Z'
     note: 'From CHI 2027: Full Paper Due'
   title: The ACM Conference on Human Factors in Computing Systems
+chi2029:
+  acceptanceRate: 25.33
+  acceptanceRateYear: 2026
+  acceptedPapers: 1705
+  conferenceEndDate: '2029-05-15'
+  conferenceStartDate: '2029-05-10'
+  dataSrc: estimate
+  id: chi2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: CHI 2029
+  submittedPapers: 6730
+  tags: *id001
+  timeline:
+  - deadline: '2028-09-11T11:59:59Z'
+    note: 'From CHI 2027: Full Paper Due'
+  title: The ACM Conference on Human Factors in Computing Systems

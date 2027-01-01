@@ -161,3 +161,24 @@ wsdm2028:
   - deadline: '2027-11-18T11:59:59Z'
     note: 'From WSDM 2027: Paper submission (short papers)'
   title: ACM International Conference on Web Search and Data Mining
+wsdm2029:
+  acceptanceRate: 16.31
+  acceptanceRateYear: 2026
+  acceptedPapers: 100
+  conferenceEndDate: '2029-02-20'
+  conferenceStartDate: '2029-02-15'
+  dataSrc: estimate
+  h5Index: 77
+  id: wsdm2029
+  isApproximateDeadline: true
+  rating: A
+  shortname: WSDM 2029
+  submittedPapers: 613
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2028-08-18T11:59:59Z'
+    deadline: '2028-08-25T11:59:59Z'
+    note: 'From WSDM 2027: Paper submission (full papers)'
+  - deadline: '2028-11-18T11:59:59Z'
+    note: 'From WSDM 2027: Paper submission (short papers)'
+  title: ACM International Conference on Web Search and Data Mining

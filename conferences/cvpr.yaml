@@ -157,3 +157,21 @@ cvpr2028:
   - abstractDeadline: '2027-11-11T11:59:59Z'
     deadline: '2027-11-17T11:59:59Z'
   title: Computer Vision and Pattern Recognition Conference
+cvpr2029:
+  acceptanceRate: 25.3
+  acceptanceRateYear: 2026
+  acceptedPapers: 4071
+  conferenceEndDate: '2029-06-27'
+  conferenceStartDate: '2029-06-22'
+  dataSrc: estimate
+  h5Index: 450
+  id: cvpr2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: CVPR 2029
+  submittedPapers: 16092
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2028-11-11T11:59:59Z'
+    deadline: '2028-11-17T11:59:59Z'
+  title: Computer Vision and Pattern Recognition Conference

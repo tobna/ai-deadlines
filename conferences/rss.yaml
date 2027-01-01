@@ -95,3 +95,15 @@ rss2028:
   - deadline: '2027-12-05T11:59:59Z'
     note: 'From RSS 2027: Stage 1: initial 6-page extended abstract submission'
   title: Robotics Science and Systems
+rss2029:
+  conferenceEndDate: '2029-07-11'
+  conferenceStartDate: '2029-07-06'
+  dataSrc: estimate
+  id: rss2029
+  isApproximateDeadline: true
+  shortname: RSS 2029
+  tags: *id001
+  timeline:
+  - deadline: '2028-12-05T11:59:59Z'
+    note: 'From RSS 2027: Stage 1: initial 6-page extended abstract submission'
+  title: Robotics Science and Systems

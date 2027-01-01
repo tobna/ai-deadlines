@@ -62,3 +62,17 @@ explains2028:
   - deadline: '2028-06-04T11:59:59Z'
     note: 'From EXPLAINS 2027: Position / Regular Papers (2nd stage)'
   title: International Conference on Explainable AI for Neural and Symbolic Methods
+explains2029:
+  conferenceEndDate: '2029-11-01'
+  conferenceStartDate: '2029-10-27'
+  dataSrc: estimate
+  id: explains2029
+  isApproximateDeadline: true
+  shortname: EXPLAINS 2029
+  tags: *id001
+  timeline:
+  - deadline: '2029-04-28T11:59:59Z'
+    note: 'From EXPLAINS 2027: Regular Papers'
+  - deadline: '2029-06-04T11:59:59Z'
+    note: 'From EXPLAINS 2027: Position / Regular Papers (2nd stage)'
+  title: International Conference on Explainable AI for Neural and Symbolic Methods

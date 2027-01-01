@@ -158,3 +158,21 @@ aistats2028:
   - abstractDeadline: '2027-09-30T11:59:59Z'
     deadline: '2027-10-07T11:59:59Z'
   title: International Conference on Artificial Intelligence and Statistics
+aistats2029:
+  acceptanceRate: 28.07
+  acceptanceRateYear: 2026
+  acceptedPapers: 590
+  conferenceEndDate: '2029-05-08'
+  conferenceStartDate: '2029-05-03'
+  dataSrc: estimate
+  h5Index: 101
+  id: aistats2029
+  isApproximateDeadline: true
+  rating: A
+  shortname: AISTATS 2029
+  submittedPapers: 2102
+  tags: *id001
+  timeline:
+  - abstractDeadline: '2028-09-30T11:59:59Z'
+    deadline: '2028-10-07T11:59:59Z'
+  title: International Conference on Artificial Intelligence and Statistics

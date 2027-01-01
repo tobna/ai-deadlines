@@ -139,3 +139,21 @@ icra2028:
   - deadline: '2027-09-16T07:59:59Z'
     note: 'From ICRA 2027: Paper Submission'
   title: IEEE International Conference on Robotics and Automation
+icra2029:
+  acceptanceRate: 38.04
+  acceptanceRateYear: 2026
+  acceptedPapers: 1882
+  conferenceEndDate: '2029-05-29'
+  conferenceStartDate: '2029-05-24'
+  dataSrc: estimate
+  h5Index: 122
+  id: icra2029
+  isApproximateDeadline: true
+  rating: A*
+  shortname: ICRA 2029
+  submittedPapers: 4947
+  tags: *id001
+  timeline:
+  - deadline: '2028-09-16T07:59:59Z'
+    note: 'From ICRA 2027: Paper Submission'
+  title: IEEE International Conference on Robotics and Automation
